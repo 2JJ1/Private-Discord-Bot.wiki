@@ -59,7 +59,7 @@ Using this command will enable Discord's built-in rate limit for the text-channe
 To remove the warn role from a member, say, ```!unwarn @mention```.
 
 **Add role**  
-To add a role to a member, say, ```!addrole @mention @<!-- -->role|roleName```. Roles that can be added must be whitelisted in {settings.modCommands.addRoleWhitelist}. The array is expected to be a list of role IDs.
+To add a role to a member, say, ```!addrole @mention @role|roleName```. Roles that can be added must be whitelisted in {settings.modCommands.addRoleWhitelist}. The array is expected to be a list of role IDs.
 
 ## Non-cli-features
 
