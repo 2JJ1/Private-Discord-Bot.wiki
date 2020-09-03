@@ -9,7 +9,7 @@ _The command prefix is defined in settings.js. By default, it is "!", so this co
 The commands follow mostly the same convention as a typical Linux or Windows CLI. Options are defined with a double dash and option values should be enclosed by quotes if the value has spaces.
 
 ### Moderator commands
-_Members with the moderator role, admin role, or ADMINISTRATOR permission are able to use these commands.
+_Members with the moderator role, admin role, or ADMINISTRATOR permission are able to use these commands._
 
 **Mute**  
 Members with the mute role will not be able to send messages or talk in voice channels.
