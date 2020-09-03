@@ -1,5 +1,6 @@
-To learn how to set up the bot, please view [README.md](https://github.com/2JJ1/Private-Discord-Bot/blob/master/README.md).
 **_This documentation is incomplete!_**
+
+To learn how to set up the bot, please view [README.md](https://github.com/2JJ1/Private-Discord-Bot/blob/master/README.md).
 
 _If you wish to use a feature, make sure it is turned on in settings.js. Most are turned off by default_
 
