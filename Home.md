@@ -6,13 +6,18 @@ _If you wish to use a feature, make sure it is turned on in settings.js. Most ar
 
 ## Commands
 _The command prefix is defined in settings.js. By default, it is "!", so this commands list will show commands using "!"._
+The commands follow mostly the same convention as a typical Linux or Windows CLI. Options are defined with a double dash and option values should be enclosed by quotes if the value has spaces.
 
 ### Moderator commands
-**muting**  
-To permanently mute, say, ```!mute @member```.  
-You can set a temporary mute using the "--hours" option. You can specificy between 1-336 hours(2 weeks max). Example: ```!mute @member --hours 1```
+
+**Mute**  
+To permanently mute, say, ```!mute @mention```.  
+You can set a temporary mute using the ```--hours``` option. You can specify between 1-336 hours(2 weeks max). Example: ```!mute @mention --hours 1```.  
+Temporary mutes can also be set using the ```--days``` option with a number between 1-14. Example: ```!mute @mntion --days 1```.  
+To attach a reason, append the ```--reason``` option and specify your text in between quotes. Example ```!mute @mention --reason "Broke rule #1"```.
 
 ## Non-cli-features
+
 {settings.prefix} : To initiate a command, the message must start with this string.
 
 {settings.status} : The string value will be shown as the bot's Discord status while online.
