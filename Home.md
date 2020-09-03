@@ -9,12 +9,39 @@ _The command prefix is defined in settings.js. By default, it is "!", so this co
 The commands follow mostly the same convention as a typical Linux or Windows CLI. Options are defined with a double dash and option values should be enclosed by quotes if the value has spaces.
 
 ### Moderator commands
+_Members with the moderator role, admin role, or ADMINISTRATOR permission are able to use these commands.
 
 **Mute**  
-To permanently mute, say, ```!mute @mention```.  
+Members with the mute role will not be able to send messages or talk in voice channels.
+To add the mute role to a member, say, ```!mute @mention```.
 You can set a temporary mute using the ```--hours``` option. You can specify between 1-336 hours(2 weeks max). Example: ```!mute @mention --hours 1```.  
 Temporary mutes can also be set using the ```--days``` option with a number between 1-14. Example: ```!mute @mntion --days 1```.  
 To attach a reason, append the ```--reason``` option and specify your text in between quotes. Example ```!mute @mention --reason "Broke rule #1"```.
+
+**Unmute**  
+By removing the mute role from a member, they will be able to send messages and talk in voice channels again.  
+To remove the mute role from a member, say, ```!unmute @mention```.  
+
+**Add mini-moderators**
+Mini-moderators are able to delete messages, use the mute command, unmute command, and purge command. To add the mini-moderator role to a member, say, ```!addminimoderator @mention```. The role will be created if it does not already exist.
+
+**Remove mini-moderators**
+To remove the mini-moderator role from a member, say, "!removeminimoderator @mention".
+
+**Ban**
+To ban a member from the guild, say, ```!ban @mention```. To attach a reason for the guild audit logs, append the "--reason" option. For example, ```!ban @mention --reason "Repetitively broke rule #1"```.
+
+**Unban**
+To unban a member from the guild, say, ```!unban @mention```.
+
+**Kick**
+To kick a member from the guild, say, ```!kick @mention```. To attach a reason for the guild audit logs, append the ```--reason``` option. For example, ```!ban @mention --reason "Spamming"```.
+
+**Purge**
+This command will delete the messages from the text-channel this command was used in. Plainly saying, ```!purge``` will delete the latest 100 messages.  
+To delete a more specific amount of messages, use the ```--count``` option. For example, ```!purge --count 50```. Choosing to not specify the count option will by default, use 100.  
+The only delete messages containing a certain piece of text, use the ```--search``` option. For example, ```!purge --search "porn"``` will delete from the most recent 100 messages containing the text, "porn". You can use the ```--count``` option in combination.  
+To filter using regex rather than using the string search filter, use the ```--regex``` option. For example, ```!purge --regex "/.orn/gi"``` will delete messages containing "PoRN-hub.com", "corn", and "BORN" from the latest 100 messages. You can use the ```--count``` option in combination.  
 
 ## Non-cli-features
 
@@ -46,3 +73,4 @@ To attach a reason, append the ```--reason``` option and specify your text in be
 
 {settings.trackInvites} : If set to true, this will log new member join information to #logs. If the text-channel does not exist, it will be created. The logged information will include the member who joined, what invite they used, who made the invite, and how many uses the invite has.
 
+{settings.moderator.rateLimitKicks} : If set to true, this will limit the number of kicks and bans to 25 per 24 hours. This will help prevent server nuking.
